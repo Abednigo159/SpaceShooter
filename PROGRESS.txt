@@ -1,0 +1,23 @@
+TO DO LIST
+
+JET
+
+- MOVING (done)
+- SHOOTING (done)
+- COLLISION
+
+ENEMY1
+
+- SPAWN (done)
+- STOPS (done)
+- ATTACK (done)
+- BLINK (done)
+
+ENEMY2
+- SPAWN
+- 
+
+COLLISIONS
+
+- BULLET (done)
+- E1DAMAGE (done)
