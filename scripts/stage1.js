@@ -4,7 +4,7 @@ import{spawnBullets, moveBullets, drawBullets, collide} from "./bullets.js";
 import {drawEnemy1, enemy1Behavior, spawnEnemy1, e1BeenHit} from "./enemy1.js";
 import {drawEnemy2, e2BeenHit, enemy2Behavior, spawnEnemy2 } from "./enemy2.js";
 import {BOSS, spawnBoss,drawBoss, phase1, phase2, moveBossBullets, drawBossBullets, bossBeenHit} from "./bossEnemy.js";
-import { restartButton, gameOver, complete, restartButtonClicked, restartGame } from "./UI.js";
+import { instruction, restartButton, gameOver, complete, restartButtonClicked, restartGame } from "./UI.js";
 
 export const GAME = {
     running: true,
@@ -65,9 +65,11 @@ function runGame(timeStamp = 0){
     CTX.clearRect(0, 0, GAME_WIDTH, GAME_HEIGHT);
     if(!GAME.running){
         if(GAME.complete){
+            instruction();
             complete();
         }
         else if(GAME.over){
+            instruction();
             gameOver();
         }
 

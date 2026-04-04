@@ -6,11 +6,24 @@ import { ENEMIES2 } from "./enemy2.js";
 import { BOSS } from "./bossEnemy.js";
 import {BULLETS} from "./bullets.js";
 
+const INSTRUCTION = new Image();
+INSTRUCTION.src = "../assets/buttons.png";
+const INSTRUCTION_WIDTH = 243;
+const INSTRUCTION_HEIGHT = 92;
+const instructionPlacement = {
+    x: GAME_WIDTH / 2 - INSTRUCTION_WIDTH / 2,
+    y: GAME_HEIGHT / 4 - INSTRUCTION_HEIGHT / 2
+}
+
 const buttonWidth = 200;
 const buttonHeight = 66;
 const button = {
     x: (GAME_WIDTH / 2) - (buttonWidth / 2),
     y: (GAME_HEIGHT / 4) * 3 - buttonHeight
+}
+
+export function instruction(){
+    CTX.drawImage(INSTRUCTION, instructionPlacement.x, instructionPlacement.y, INSTRUCTION_WIDTH, INSTRUCTION_HEIGHT);
 }
 
 export  function gameOver(){
